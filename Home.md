@@ -1,6 +1,6 @@
 
 ## Advanced Android App Development by  Google
-## Productionize and Publish Yous the globe.
+# Productionize and Publish Yous the globe.
 
 **About this Course**
 
