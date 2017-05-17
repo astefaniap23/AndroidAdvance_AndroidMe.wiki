@@ -1,5 +1,5 @@
-> # "Guide to the Course Code
-> Welcome to Advanced Android! In this course, you'll be creating and coding seven different sample apps to learn about the advanced capabilities of Android. They are:
+> # Guide to the Course Code
+> "Welcome to Advanced Android! In this course, you'll be creating and coding seven different sample apps to learn about the advanced capabilities of Android. They are:
 
 1.	**AndroidMe - AndroidMe is an app that lets you style your own Android by customizing it's hair and clothing! It uses Fragments, modular sections of an Activity, to create a flexible and responsive UI.**
 2.	Emojify - Emojify is a fun app that turns your face in a selfie into an appropriate Emoji based on your facial expression! This app is your introduction to using libraries.
