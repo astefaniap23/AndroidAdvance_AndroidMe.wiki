@@ -1,4 +1,4 @@
-> # Guide to the Course Code
+> # "Guide to the Course Code
 > Welcome to Advanced Android! In this course, you'll be creating and coding seven different sample apps to learn about the advanced capabilities of Android. They are:
 
 1.	**AndroidMe - AndroidMe is an app that lets you style your own Android by customizing it's hair and clothing! It uses Fragments, modular sections of an Activity, to create a flexible and responsive UI.**
@@ -8,4 +8,4 @@
 5.	ClassicalMusicQuiz - This app is simple audio-based quiz where you try to guess the composer by listening to a musical piece! It's your introduction to using Android Media Players.
 6.	MyGarden - MyGarden is a plant growing app, you get to add plants to your garden and keep them alive by regularly watering them. This app is your introduction to widgets
 7.	TeaTime - TeaTime is a mock tea ordering app that demonstrates various uses of the Espresso Testing framework (i.e. Views, AdapterViews, Intents, IdlingResources).
-, AdapterViews, Intents, IdlingResources).
+, AdapterViews, Intents, IdlingResources). "
